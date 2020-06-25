@@ -24,7 +24,7 @@ var UploadCommand = cli.Command{
 	},
 }
 
-// TODO 1: refactoring:
+// TODO: refactoring:
 //  - config extractor
 //  - processes as objects?
 //  - use config object instead of separate params
